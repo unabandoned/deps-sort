@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.3](https://github.com/unabandoned/deps-sort/compare/deps-sort-v2.1.2...deps-sort-v2.1.3) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#49](https://github.com/unabandoned/deps-sort/issues/49)) ([575758e](https://github.com/unabandoned/deps-sort/commit/575758e83f949c6f9b5ea769512b0caf63523994))
+
 ## [2.1.2](https://github.com/unabandoned/deps-sort/compare/deps-sort-v2.1.1...deps-sort-v2.1.2) (2026-10-09)
 
 
