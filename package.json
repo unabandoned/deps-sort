@@ -2,7 +2,6 @@
   "name": "@unabandoned/deps-sort",
   "version": "2.1.2",
   "files": [
-    "CHANGELOG.md",
     "bin",
     "index.js",
     "lib",
